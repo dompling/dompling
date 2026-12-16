@@ -40,7 +40,7 @@
 ## GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dompling&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true" alt="GitHub stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dompling&show_icons=true&theme=transparent&hide_border=true" alt="GitHub stats" height="165" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dompling&layout=compact&theme=transparent&hide_border=true" alt="Top languages" height="165" />
 </p>
 
