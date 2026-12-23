@@ -1,8 +1,12 @@
+<a href="https://github.com/dompling">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg">
+    <img alt="YY — iOS tinkerer · Scriptable widgets · LiveContainer &amp; TrollStore" src="./assets/hero-light.svg" width="100%">
+  </picture>
+</a>
+
 <div align="center">
-
-# Hi, I'm YY 👋
-
-**iOS tinkerer · Scriptable widgets · LiveContainer & TrollStore**
 
 [![Followers](https://img.shields.io/github/followers/dompling?style=flat&label=Followers&logo=github)](https://github.com/dompling?tab=followers)
 [![Stars](https://img.shields.io/github/stars/dompling?style=flat&label=Stars&logo=github)](https://github.com/dompling?tab=repositories&sort=stargazers)
